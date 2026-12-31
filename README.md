@@ -6,7 +6,7 @@ Dark minimalist personal portfolio website built with HTML, CSS, and JavaScript,
 
 | Hero Section | Portfolio & Downloads |
 | :---: | :---: |
-| ![Hero Section](docs/hero-preview.png) | ![Portfolio Section](docs/portfolio-preview.png) |
+| ![Hero Section](img1.png) | ![Portfolio Section](img2.png) |
 
 ## Included Files
 - `index.html` — Main portfolio layout, navigation (`Home`, `About`, `Resume`, `Portfolio`), and contact footer
