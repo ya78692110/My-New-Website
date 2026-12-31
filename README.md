@@ -1,49 +1,78 @@
-<p align="center">
-  <svg width="100%" height="230" viewBox="0 0 1200 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Yasir Khaskheli">
-    <defs>
-      <radialGradient id="glow" cx="50%" cy="0%" r="75%">
-        <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
-        <stop offset="55%" stop-color="#064E3B" stop-opacity="0.10"/>
-        <stop offset="100%" stop-color="#05070A" stop-opacity="0"/>
-      </radialGradient>
-      <linearGradient id="strokeGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stop-color="#10B981" stop-opacity="0"/>
-        <stop offset="50%" stop-color="#34D399" stop-opacity="0.65"/>
-        <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
-      </linearGradient>
-      <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#FFFFFF"/>
-        <stop offset="100%" stop-color="#9CA3AF"/>
-      </linearGradient>
-      <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-        <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
-      </pattern>
-    </defs>
+<div align="center">
 
-    <rect width="1200" height="230" rx="14" fill="#05070A"/>
-    <rect width="1200" height="230" rx="14" fill="url(#grid)"/>
-    <rect width="1200" height="230" rx="14" fill="url(#glow)"/>
-    <rect x="0.75" y="0.75" width="1198.5" height="228.5" rx="13.25" stroke="#1F2937" stroke-opacity="0.85" stroke-width="1.5"/>
+  # YASIR KHASKHELI
+  ### Personal Portfolio & I.T Resource Hub
 
-    <text x="600" y="68" text-anchor="middle" fill="#34D399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="6">
-      STATIC WEB · ZERO FRAMEWORK
-    </text>
+  <p>
+    A minimalist, dark-themed personal portfolio built with pure HTML, CSS, and JavaScript — designed to showcase web development fundamentals, study notes, and downloadable I.T assignments.
+  </p>
 
-    <text x="600" y="136" text-anchor="middle" fill="url(#titleGrad)" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="64" font-weight="800" letter-spacing="10">
-      YASIR KHASKHELI
-    </text>
+  <!-- Tech & Status Badges -->
+  <p>
+    <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+    <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+    <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/Hosted_on-GitHub_Pages-111111?style=for-the-badge&logo=github&logoColor=10B981" alt="GitHub Pages" />
+  </p>
 
-    <line x1="240" y1="162" x2="960" y2="162" stroke="url(#strokeGrad)" stroke-width="1.2"/>
+  <!-- Quick Navigation Links -->
+  <p>
+    <a href="https://ya78692110.github.io/My-New-Website/"><strong>🌐 Live Demo</strong></a>
+    &nbsp;•&nbsp;
+    <a href="#-interface-preview"><strong>Preview</strong></a>
+    &nbsp;•&nbsp;
+    <a href="#-featured-resources"><strong>Downloads</strong></a>
+    &nbsp;•&nbsp;
+    <a href="#-connect"><strong>Contact</strong></a>
+  </p>
 
-    <text x="600" y="194" text-anchor="middle" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="3.5">
-      I.T ARCHITECTURE · FRONTEND CRAFT · GITHUB PAGES
-    </text>
-  </svg>
-</p>
+</div>
 
-<br/>
+<br />
 
-<p align="center">
-  <a href="img1.png"><img src="img1.png" width="49%" alt="Hero"/></a>
-  <a href="img2.PNG"><img src="img2.PNG" width="49%" alt="Portfolio"/></a>
-</p>
+---
+
+## Interface Preview
+
+> Designed with a **matte dark aesthetic**, sharp typography, and single-click resource access — zero clutter.
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="50%">
+        <strong>01 — Landing & Hero Section</strong><br /><br />
+        <img src="img1.png" alt="Hero Section Preview" width="100%" />
+      </td>
+      <td align="center" width="50%">
+        <strong>02 — Portfolio & Download Center</strong><br /><br />
+        <img src="img2.PNG" alt="Portfolio Section Preview" width="100%" />
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## Featured Resources
+
+Visitors can directly view and download the following I.T study materials from the portfolio:
+
+| Resource | File | Topic Covered |
+| :--- | :--- | :--- |
+| **Portfolio Assignment** | [`assign.pdf`](./assign.pdf) | Complete project & portfolio documentation |
+| **Computer Hardware Explain** | [`clf.pdf`](./clf.pdf) | Core PC hardware components & architecture |
+| **C-Language Basic Programs** | [`sue.pdf`](./sue.pdf) | Fundamental C programming examples & logic |
+
+---
+
+## Project Architecture
+
+```text
+My-New-Website/
+├── index.html          # Main structure (Home, About, Resume, Portfolio)
+├── img1.png            # README Hero preview
+├── img2.PNG            # README Portfolio preview
+├── assign.pdf          # Portfolio assignment PDF
+├── clf.pdf             # Hardware explanation PDF
+├── sue.pdf             # C-language basic programs PDF
+└── bg1.jpg, high.jpg, nice1.jpg, collage.png, skills.png, yasir1.jpg
